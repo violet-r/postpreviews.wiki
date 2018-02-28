@@ -8,7 +8,7 @@ We've launched collectibles, so now we want you to get the word out and show it 
 * (Optional) Add your list of [participated events](http://bandori.party/events/) and [played songs](http://bandori.party/songs/) and [customize your profile](http://bandori.party/settings/) to your liking.
 * Go to your profile and click the Twitter icon button at the top to tweet about it. Add your own message to the tweet if you'd like. **IMPORTANT--** Make sure you include the hashtag "#BanpaCollection" so we can see it!
 
-Winners will be selected in 3 criteria!
+### Winners will be selected in 3 criteria!
 * A randomly picked tweet using **"#BanpaCollection"**
 * Nicest account profile handpicked by staff (with cards & details filled, links added and nice presentation at the top-- make sure you used your own graphics or you will not be qualified here or you will be rejected)
 * The highest number of retweets + likes (combined) using **"#BanpaCollection"**
@@ -16,7 +16,7 @@ Winners will be selected in 3 criteria!
 ## Entering via Banpa Activties
 For activities, it'll be a bit simpler. Write a compelling post about why your best girl means so much to you. Don't be skimpy! You love her after all, don't you? You can include images of your shrine, anything you've done to celebrate her birthday, or draw some fan art/share your fan art! If you use images that don't belong to you or aren't sourced from the game itself, please credit and use their permission. The tag used for this contest will be **"#ChangeYourBestGirl"**. Please, do not use negative words/present other girls as negative to promote your own, as it is [against our guidelines](https://bandori.party/wiki/Rules%20on%20Posting%20Activities) and will be deleted and ineligible for competition.
 
-There will be 2 prizes for this category!
+### There will be 2 prizes for this category!
 * The most liked activity using the "#ChangeYourBestGirl"
 * Staff Pick (Made Us Cry & Almost Changed Our Best Girl For You Award)
 
@@ -25,4 +25,6 @@ If you want a simple approach, you can leave a line about what else you think ne
 
 Fill it out here.
 
-### Prizes
+## Prizes
+
+Some art n shit
