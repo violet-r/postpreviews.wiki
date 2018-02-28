@@ -25,4 +25,4 @@ If you want a simple approach, you can leave a line about what else you think ne
 
 Fill it out here.
 
-##$ Prizes
+### Prizes
