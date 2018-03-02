@@ -37,6 +37,8 @@ One tweet will be selected randomly. The winner will get Arisa Ichigaya badge.
 
 ![Arisa Ichigaya badge giveaway](https://i.imgur.com/FMrWLaO.png)
 
+*If you win and you want to swap prize with another winner, ask them and let us know!*
+
 ## Feedback Giveaway
 
 If you want a simple approach, you can leave a line about what else you think needs to be on Bandori.Party, how you feel about the site, or if you wanna let us know we're awesome and the site is worth crying ourselves to sleep in exhaustion sometimes (I'm joking) (but really). We will choose 3 random people that submit **valid feedback** from the form. What's valid feedback? Anything longer than 4 sentences and isn't just a random "owo what's this" or a spammy link to check out your Myspace account or whatever.
@@ -45,7 +47,7 @@ Fill it out [here](https://docs.google.com/forms/d/1lfd3x4TX6R1IYrZqhwPN_GqghCQp
 
 #### Prizes
 
-XXX
+1 custom art?
 
 ***
 
