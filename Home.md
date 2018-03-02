@@ -29,7 +29,9 @@ The nicest profile handpicked by staff (with cards & details filled, links added
 
 - **Random**
 
-One tweet will be selected randomly. The winner will get XXX.
+One tweet will be selected randomly. The winner will get Arisa Ichigaya badge.
+
+![Arisa Ichigaya badge giveaway](https://i.imgur.com/FMrWLaO.png)
 
 ## Feedback Giveaway
 
