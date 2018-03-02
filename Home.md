@@ -21,11 +21,15 @@ Hi all, aren't you super excited about the collections and activities being impl
 
 - **Most popular**
 
-The tweet with the highest number of likes + retweets (combined) will get a XXX.
+The tweet with the highest number of likes + retweets (combined) will get 1 Maya Yamato pick.
+
+![Maya Yamato pick giveaway](https://i.imgur.com/V8Ofl5z.jpg)
 
 - **Staff favorite**
 
-The nicest profile handpicked by staff (with cards & details filled, links added and nice presentation at the top) will get XXX.
+The nicest profile handpicked by staff (with cards & details filled, links added and nice presentation at the top) will get 1 Saaya Yamabuki rubber strap.
+
+![Saaya Yamabuki rubber strap giveaway](https://i.imgur.com/7esdRsp.jpg)
 
 - **Random**
 
