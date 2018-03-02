@@ -8,7 +8,7 @@ Hi all, aren't you super excited about the collections and activities being impl
 
 2. Customize your profile to fit your style: [settings](https://bandori.party/settings/).
 
-3. (Optional) Add your list of [participated events](https://bandori.party/events/), [played songs](https://bandori.party/songs/], and [favorite cards](https://bandori.party/cards/).
+3. (Optional) Add your list of [participated events](https://bandori.party/events/), [played songs](https://bandori.party/songs/), and [favorite cards](https://bandori.party/cards/).
 
 4. Go to [your profile](https://bandori.party/me/) and click the Twitter icon button at the top to tweet about it. You can change the content of the tweet and add images if you'd like, but make sure your keep:
     - The link to your profile
