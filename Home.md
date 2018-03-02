@@ -17,7 +17,7 @@ Hi all, aren't you super excited about the collections and activities being impl
 
 *Note: If you include images, only use official artworks, artworks you own, or fan artworks that are approved by the artist and credited.*
 
-### Prizes
+#### Prizes
 
 - **Most popular**
 
@@ -30,6 +30,21 @@ The nicest profile handpicked by staff (with cards & details filled, links added
 - **Random**
 
 One tweet will be selected randomly. The winner will get XXX.
+
+## Feedback Giveaway
+
+If you want a simple approach, you can leave a line about what else you think needs to be on Bandori.Party, how you feel about the site, or if you wanna let us know we're awesome and the site is worth crying ourselves to sleep in exhaustion sometimes (I'm joking) (but really). We will choose 3 random people that submit **valid feedback** from the form. What's valid feedback? Anything longer than 4 sentences and isn't just a random "owo what's this" or a spammy link to check out your Myspace account or whatever.
+
+Fill it out [here](https://docs.google.com/forms/d/1lfd3x4TX6R1IYrZqhwPN_GqghCQpBLwNkkwro7uBAxI/viewform).
+
+#### Prizes
+
+XXX
+
+***
+
+For next time
+
 
 ## Entering via Banpa Activties
 For activities, it'll be a bit simpler. Write a compelling post about why your best girl means so much to you. Don't be skimpy! You love her after all, don't you? You can include images of your shrine, anything you've done to celebrate her birthday, or draw some fan art/share your fan art! If you use images that don't belong to you or aren't sourced from the game itself, please credit and use their permission. The tag used for this contest will be **"#ChangeYourBestGirl"**. Please, do not use negative words/present other girls as negative to promote your own, as it is [against our guidelines](https://bandori.party/wiki/Rules%20on%20Posting%20Activities) and will be deleted and ineligible for competition.
