@@ -2,11 +2,20 @@
 
 Hi all, aren't you super excited about the collections and activities being implemented on the site? We sure are! We're so excited, we're holding a few contests and giveaways for the occasion. Read below for some different ways to enter and prizes we have included for this fantastic occasion! You can enter the contest in all 3 areas of entry if you'd like to bolster your chances. However, you can only win a category once. If you win in multiple, the runner-up in that area will be getting the prize.
 
-## Entering via Twitter
-We've launched collectibles, so now we want you to get the word out and show it off!
-* Add your cards to your collection from [this link](http://bandori.party/cards/?get_started&view=icons)
-* (Optional) Add your list of [participated events](http://bandori.party/events/) and [played songs](http://bandori.party/songs/) and [customize your profile](http://bandori.party/settings/) to your liking.
-* Go to your profile and click the Twitter icon button at the top to tweet about it. Add your own message to the tweet if you'd like. **IMPORTANT--** Make sure you include the hashtag "#BanpaCollection" so we can see it!
+## Twitter Giveaway
+
+1. Add your cards to your collection from [this link](https://bandori.party/cards/?get_started&view=icons&version=JP&ordering=i_rarity&reverse_order=on)
+
+2. Customize your profile to fit your style: [settings](https://bandori.party/settings/)
+
+3. (Optional) Add your list of [participated events](https://bandori.party/events/), [played songs](https://bandori.party/songs/], and [favorite cards](https://bandori.party/cards/).
+
+4. Go to [your profile](https://bandori.party/me/) and click the Twitter icon button at the top to tweet about it. You can change the content of the tweet and add images if you'd like, but make sure your keep:
+    - The link to your profile
+    - The hashtag #MyBandoriParty_Giveaway
+    - Mention @BandoriParty
+
+*Note: If you include images, only use official artworks, artworks you own, or fan artworks that are approved by the artist and credited.*
 
 ### Winners will be selected in 3 criteria!
 * A randomly picked tweet using **"#BanpaCollection"**
