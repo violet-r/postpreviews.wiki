@@ -2,7 +2,7 @@
 
 Hi all, I know all of our socks were rocked plum off when [GBP WW announced Baby Shark](https://twitter.com/bangdreamgbp_EN/status/1241998283813408768?s=20) was really coming this month [(we reported it first)](https://twitter.com/BandoriParty/status/1240821991613087744?s=20)... We've seen a lot of positive feedback regarding the decision to have this collaboration on the Worldwide server, and plenty of negative as well. However, at Bandori.Party we try to see the best of things and have decided to hold...
 
-## THE #BBSChallenge!!! 
+## THE #BBSCHALLENGE!! 
 What is that, you ask? Well, it's a cute idea hatched up by our master, db0, where BanG Dream! Cosplayers can dress up as their favorite characters, and do the "Baby Shark" dance! Having fun and dancing to this infectious meme-song can actually leave you in a good mood sometimes, and seeing your favorite characters do the dance can only enhance the experience, right? However, we also are looking forward to even seeing **NON-COSPLAY** entries from our community members as well!
 
 __**What is the Baby Shark Dance?**__
