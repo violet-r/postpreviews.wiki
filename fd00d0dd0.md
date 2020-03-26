@@ -21,7 +21,8 @@ __**Guidelines**__
 3. No need for a high-quality cosplay! In fact, closet cosplay would be amazing to see from our community members!
 4. Have fun <3
 
-__**Prize? Prize? Priiize?!**__
+__**Prize? Prize? Priiize?!**
+***
 A lucky participant will be eligible for a digital prize. We may scale up the prizes for more entries, so stay tuned to this post to see any progress!
 
 ## Submissions Begin... NOW!
