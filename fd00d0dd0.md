@@ -9,7 +9,7 @@ What is that, you ask? Well, it's a cute idea hatched up by our master, db0, whe
 __**What is the Baby Shark Dance?**__
 We teamed up with community member and cosplayer, [lu ☆ ](https://twitter.com/himboluvr) to show you how it's done!
 
-[![How to do the Baby Shark Dance!](https://i.imgur.com/KAu7RpW.png)(https://www.youtube.com/watch?v=oZFsT0UYa-4)
+[![How to do the Baby Shark Dance](https://i.imgur.com/KAu7RpW.png)](https://www.youtube.com/watch?v=oZFsT0UYa-4)
 
 __**How Do I Participate?**__
 1. Dress up as your favorite girl, or otherwise, from BanG Dream!
