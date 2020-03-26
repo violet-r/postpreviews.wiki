@@ -6,7 +6,7 @@ Hi all, I know all of our socks were rocked plum off when [GBP WW announced Baby
 What is that, you ask? Well, it's a cute idea hatched up by our master, db0, where BanG Dream! Cosplayers can dress up as their favorite characters, and do the "Baby Shark" dance! Having fun and dancing to this infectious meme-song can actually leave you in a good mood sometimes, and seeing your favorite characters do the dance can only enhance the experience, right? However, we also are looking forward to even seeing **NON-COSPLAY** entries from our community members as well!
 
 __**What is the Baby Shark Dance?**__
-We teamed up with community member and cosplayer, [lu ☆ ](https://twitter.com/himboluvr) to show you how it's done!
+We teamed up with community member and cosplayer, [lu ☆ ](https://twitter.com/himboluvr) to show you how it's done! Click the photo below to see her amazing example!
 
 [![How to do the Baby Shark Dance](https://i.imgur.com/KAu7RpW.png)](https://www.youtube.com/watch?v=oZFsT0UYa-4)
 
