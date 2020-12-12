@@ -1,4 +1,4 @@
-## Bandori Stocking Stuffing Party
+# Bandori Stocking Stuffing Party
 
 *A Bandori.Party special contest*
 
@@ -16,7 +16,7 @@ Decide a few small items that your best girl may enjoy, stuff them in a festive 
 
 ### How Do I Participate?
 
-To enter the contest, you must make a new activity on this website with at least one themed photo containing your designed stocking.
+To enter the contest, you must make a new activity on this website with at least one themed photo containing your designed stocking. Try to think of what things you would get a Bandori girl for their stocking stuffers! You can hand-draw a stocking and items, make a digital or physical collage, or even make a real-life stocking for your best girl! The limits are endless. If you're unsure if something will qualify, please leave a comment on the post and we will try to answer it for you ASAP!
 
 ### Rules
 
@@ -28,7 +28,7 @@ To enter the contest, you must make a new activity on this website with at least
 
 #### Note- Please include links for pictures and photographs from smaller, independent stores! (etsy, redbubble, etc)
 
-###Prizing###
+### Prizes!
 
 There will be three randomly selected submissions who will receive a digital prize from one of our community artist/designers! Prizes could include your choice of an art commission from one of our community artists, an edit, or a social media package (header/avatar/intro), to name a few things!
 
@@ -37,11 +37,11 @@ There will be three randomly selected submissions who will receive a digital pri
 ### Examples
 
 Sayo The Potato
-![img(https://cdn.discordapp.com/attachments/331447701193490436/786820220794830878/image0.png)
+![Sayo Drawn Example](https://cdn.discordapp.com/attachments/331447701193490436/786820220794830878/image0.png)
 
 
 Hagumi The Croquette
-![img](https://imgur.com/a/NMhCWje)
+![Hagumi Collage Example](https://imgur.com/a/NMhCWje)
 
 **Hagumi Example Item Links**
 [beanie](https://www.etsy.com/listing/850212464/just-peachy-kawaii-beanie-hat-for-women?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=cute+beanie&ref=sr_gallery-1-50&organic_search_click=1&pro=1)
