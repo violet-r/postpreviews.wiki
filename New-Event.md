@@ -1,4 +1,4 @@
-# Bandori Stocking Stuffing Party
+# Bandori Stocking Stuffing Party!
 
 *A Bandori.Party special contest*
 
