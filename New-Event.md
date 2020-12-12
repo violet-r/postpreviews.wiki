@@ -20,11 +20,11 @@ To enter the contest, you must make a new activity on this website with at least
 
 ### Rules
 
-*Please use the tag **#StockingStuffingParty** on your posts!
-*Only one entry is permitted! Select **one type only**. You can add multiple to one post, but only one is to be selected as your entry!
-*You can submit either a drawn entry (traditional or artistic), a collage of photos or a physical stocking. 
-*General guidelines towards activities apply- don’t put anything inappropriate in your entry! 
-*MUST be submitted within the deadline of 12/12/2020 to 12/25/2020
+* Please use the tag **#StockingStuffingParty** on your posts!
+* Only one entry is permitted! Select **one type only**. You can add multiple to one post, but only one is to be selected as your entry!
+* You can submit either a drawn entry (traditional or artistic), a collage of photos or a physical stocking. 
+* General guidelines towards activities apply- don’t put anything inappropriate in your entry! 
+* MUST be submitted within the deadline of 12/12/2020 to 12/25/2020
 
 #### Note- Please include links for pictures and photographs from smaller, independent stores! (etsy, redbubble, etc)
 
@@ -44,6 +44,7 @@ Hagumi The Croquette
 ![Hagumi Collage Example](https://i.imgur.com/Oz69wRM.png)
 
 **Hagumi Example Item Links**
+
 [beanie](https://www.etsy.com/listing/850212464/just-peachy-kawaii-beanie-hat-for-women?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=cute+beanie&ref=sr_gallery-1-50&organic_search_click=1&pro=1)
 [strawberry bubble bath](https://www.etsy.com/listing/839352453/strawberry-bubble-bath-bath-soak-bath?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=bubble+bath&ref=sr_gallery-2-16&organic_search_click=1)
 [Michelle Enamel Pin, shout out to IvoryIce!](https://www.etsy.com/listing/855579648/michelle-enamel-pin?ref=search_recently_viewed-1)
