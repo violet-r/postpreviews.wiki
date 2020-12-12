@@ -41,7 +41,7 @@ Sayo The Potato
 
 
 Hagumi The Croquette
-![Hagumi Collage Example](https://imgur.com/a/NMhCWje)
+![Hagumi Collage Example](https://i.imgur.com/Oz69wRM.png)
 
 **Hagumi Example Item Links**
 [beanie](https://www.etsy.com/listing/850212464/just-peachy-kawaii-beanie-hat-for-women?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=cute+beanie&ref=sr_gallery-1-50&organic_search_click=1&pro=1)
