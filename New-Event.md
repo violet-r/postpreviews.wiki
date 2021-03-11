@@ -1,53 +1,46 @@
-# Bandori Stocking Stuffing Party!
+## Community Event Announcement: DaysofBanGDream!
 
-*A Bandori.Party special contest*
+Hello, hello! It’s me, the staff member with the scuffed profile picture! 
 
-Do you want Sayo to munch on more potatoes? Would you like to give Rimi or Himari a “Hakanai” button?
+It's been a while since the last event, hasn’t it.  All of the Christmas stockings looked amazing. It has been three months, maybe longer? 
 
-Then...
+Oh, that means it’s almost time for Bandori EN’s third anniversary. 
 
-Celebrate the 2020 holiday season by designing a Christmas stocking catered for your favorite character!
+And that means Morfonica is making their way to Bandori EN. The band is symbolized by a butterfly, an icon of change.
 
-Decide a few small items that your best girl may enjoy, stuff them in a festive sock, jingle jingle boom boom, and upload it to Bandori.Party!
+So, we would like to know how Bandori changed your life. Maybe you were inspired by a character? Maybe a live event caused you to pick up an instrument? What if you met a good group of friends through Bang Dream? Or maybe you started raising rabbits because of OTae? 
 
-### Dates
+We don’t know, so that’s why we want to know your story~
 
-**12/12/2020 to 12/25/2020**
+Submissions are due by [utcdate=2021-04-16T00:00:00][/utcdate], which is in [countdown=2021-04-16T00:00:00][/countdown]
 
-### How Do I Participate?
+# How Do I Participate?
 
-To enter the contest, you must make a new activity on this website with at least one themed photo containing your designed stocking. Try to think of what things you would get a Bandori girl for their stocking stuffers! You can hand-draw a stocking and items, make a digital or physical collage, or even make a real-life stocking for your best girl! The limits are endless. If you're unsure if something will qualify, please leave a comment on the post and we will try to answer it for you ASAP!
+To enter, you must make a new activity with the hashtag, #DaysofBanGDream on this website expressing how Bang Dream has influenced your life in a positive way. Do anything you want. Write something, draw something, express it through poetry, maybe write some song lyrics or parody an existing song, drop a music cover, do anything you can think of! You can also use the same hashtag on Instagram or Twitter!
 
-### Rules
+# Rules
 
-* Please use the tag **#StockingStuffingParty** on your posts!
-* Only one entry is permitted! Select **one type only**. You can add multiple to one post, but only one is to be selected as your entry!
-* You can submit either a drawn entry (traditional or artistic), a collage of photos or a physical stocking. 
-* General guidelines towards activities apply- don’t put anything inappropriate in your entry! 
-* MUST be submitted within the deadline of 12/12/2020 to 12/25/2020
+Do not be inappropriate 
+No low effort posts/memes (Low effort- one liners, or something short)
+Post during the event period
 
-#### Note- Please include links for pictures and photographs from smaller, independent stores! (etsy, redbubble, etc)
+# Prizes
 
-### Prizes!
-
-There will be three randomly selected submissions who will receive a digital prize from one of our community artist/designers! Prizes could include your choice of an art commission from one of our community artists, an edit, or a social media package (header/avatar/intro), to name a few things!
-
-*If there are more than 15 unique entries, one entry will be selected to receive a physical prize!*
-
-### Examples
-
-Sayo The Potato
-![Sayo Drawn Example](https://cdn.discordapp.com/attachments/331447701193490436/786820220794830878/image0.png)
+Community members who participate (on the site) will receive an EXCLUSIVE, MEGA AWESOME participation badge after the event ends! (Artwork in progress, but trust me lads, it will be rad)
 
 
-Hagumi The Croquette
-![Hagumi Collage Example](https://i.imgur.com/Oz69wRM.png)
+# Guideline for Good vs Bad Examples
 
-**Hagumi Example Item Links**
+**Good examples**
+* Hi, I’m AyaHina24, and my whole life, I’ve been afraid of public speaking because I’d always make mistakes. I started Bandori, and found myself drawn to Aya. Despite being a total klutz, she continues moving forward and inspiring others. Through Aya, I learned that it's okay to make mistakes, and that helped with my confidence.
 
-[beanie](https://www.etsy.com/listing/850212464/just-peachy-kawaii-beanie-hat-for-women?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=cute+beanie&ref=sr_gallery-1-50&organic_search_click=1&pro=1)
-[strawberry bubble bath](https://www.etsy.com/listing/839352453/strawberry-bubble-bath-bath-soak-bath?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=bubble+bath&ref=sr_gallery-2-16&organic_search_click=1)
-[Michelle Enamel Pin, shout out to IvoryIce!](https://www.etsy.com/listing/855579648/michelle-enamel-pin?ref=search_recently_viewed-1)
-[Christmas Stocking](https://www.etsy.com/listing/549805888/monogrammed-christmas-stocking-reindeer?ref=search_recently_viewed-2)
+* Hi, I’m 420MocaLisa, and I saw Saechi just destroy her guitar in front of a live audience. She looked so cool, and it made me also want to buy a guitar. I’m still not as cool as her, but I can play a few chords. 
 
-Have fun with the event! We can't wait to see what you come up with~
+**Bad examples**
+* I saw Ran skip class and go to the rooftop. Now, I just skip class and don’t care. (Don’t skip class, y’all)
+
+* I saw Kaoru and now I’m gay. (While Kaoru is gay, the person in this example does not really go into detail on how Kaoru helped discover their sexuality.)
+
+# Closing Thoughts
+
+Now that you all know the rules, and what to do, go make some noise. We are looking forward to it :)!
