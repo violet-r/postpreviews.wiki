@@ -1,4 +1,4 @@
-## Community Event Announcement: DaysofBanGDream!
+# Community Event Announcement: DaysofBanGDream!
 
 Hello, hello! It’s me, the staff member with the scuffed profile picture! 
 
@@ -14,22 +14,22 @@ We don’t know, so that’s why we want to know your story~
 
 Submissions are due by [utcdate=2021-04-16T00:00:00][/utcdate], which is in [countdown=2021-04-16T00:00:00][/countdown]
 
-# How Do I Participate?
+## How Do I Participate?
 
 To enter, you must make a new activity with the hashtag, #DaysofBanGDream on this website expressing how Bang Dream has influenced your life in a positive way. Do anything you want. Write something, draw something, express it through poetry, maybe write some song lyrics or parody an existing song, drop a music cover, do anything you can think of! You can also use the same hashtag on Instagram or Twitter!
 
-# Rules
+## Rules
 
 Do not be inappropriate 
 No low effort posts/memes (Low effort- one liners, or something short)
 Post during the event period
 
-# Prizes
+## Prizes
 
 Community members who participate (on the site) will receive an EXCLUSIVE, MEGA AWESOME participation badge after the event ends! (Artwork in progress, but trust me lads, it will be rad)
 
 
-# Guideline for Good vs Bad Examples
+## Guideline for Good vs Bad Examples
 
 **Good examples**
 * Hi, I’m AyaHina24, and my whole life, I’ve been afraid of public speaking because I’d always make mistakes. I started Bandori, and found myself drawn to Aya. Despite being a total klutz, she continues moving forward and inspiring others. Through Aya, I learned that it's okay to make mistakes, and that helped with my confidence.
